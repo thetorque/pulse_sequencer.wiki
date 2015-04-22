@@ -22,4 +22,6 @@ There is an installation log when I setup a new computer at [this page](https://
 
 9. Get the python scripts from the repository of this project.
 
+10. Once you have purchased the Opal Kelly FPGA module XEM6010 also install the FrontPanel software that comes with it.
+
 This should be enough to get LabRAD and the Pulser server running. After this, you might have to install LabVIEW if you haven't done so.
