@@ -14,4 +14,6 @@ There is an installation log when I setup a new computer at [this page](https://
 
 5. Download and install [PyLabRAD](http://sourceforge.net/projects/pylabrad/files/pylabrad/). After this, try "import labrad" and it shouldn't complain if everything went fine.
 
-6. 
+6. Install [NumPy](http://sourceforge.net/projects/numpy/files/)
+
+7. Get the LabRAD manager from [here.](http://sourceforge.net/projects/labrad/files/LabRAD/)
