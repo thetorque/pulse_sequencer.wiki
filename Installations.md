@@ -12,4 +12,4 @@ There is an installation log when I setup a new computer at [this page](https://
 
 4. Install [Zope](https://pypi.python.org/pypi/zope.interface/4.1.2) and [Twisted](https://pypi.python.org/pypi/Twisted). When I installed them, I chose the 32-bit version and they both ran fine.
 
-5. Download and install [PyLabRAD](http://sourceforge.net/projects/pylabrad/files/pylabrad/) which includes 
+5. Download and install [PyLabRAD](http://sourceforge.net/projects/pylabrad/files/pylabrad/).
