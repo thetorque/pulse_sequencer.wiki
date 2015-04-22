@@ -15,3 +15,5 @@ There is an installation log when I setup a new computer at [this page](https://
 5. Download and install [PyLabRAD](http://sourceforge.net/projects/pylabrad/files/pylabrad/).
 
 6. Install [TortoiseSVN](http://tortoisesvn.net/downloads.html) for checking out some SVN software. MAKE SURE TO CHECK THE COMMANDLINE OPTION!!
+
+7. 
