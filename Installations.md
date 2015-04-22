@@ -21,3 +21,5 @@ There is an installation log when I setup a new computer at [this page](https://
 8. Install treedict by typing "easy_install treedict" in the command prompt. Note that you might have to install Microsoft Visual C++ compiler for Python2.7 first.
 
 9. Get the python scripts from the repository of this project.
+
+This should be enough to get LabRAD and the Pulser server running. After this, you might have to install LabVIEW if you haven't done so.
