@@ -1,0 +1,7 @@
+In this page, we describe steps that will get the Pulser up and running in a simple fixed frequency mode.
+
+## Setting up the LabRAD manager and Pulser server
+
+1. Assumed that all the software is installed and you have cloned the code from the repository, go ahead and open LadRAD manager. You can leave the port as it is. Put in the password if you need (you can change it later).
+
+2.
