@@ -2,9 +2,7 @@ In this page, we describe steps that will get the Pulser up and running in a sim
 
 ## Setting up the LabRAD manager and Pulser server
 
-1. Assumed that all the software is installed and you have cloned the code from the repository, go ahead and open LadRAD manager. You should see the LabRAD window like the one below.
-
-You can leave the port as it is. Put in the password if you need (you can change it later).
+1. Assumed that all the software is installed and you have cloned the code from the repository, go ahead and open LadRAD manager. You should see the LabRAD window like the one below. You can leave the port as it is. Put in the password if you need (you can change it later).
 
 ![LabRAD initial](https://github.com/RikenClock/pulse_sequencer/blob/master/wiki_related/002_initial_LabRAD.tiff)
 
@@ -12,7 +10,7 @@ You can leave the port as it is. Put in the password if you need (you can change
 
 ![LabRAD blank](https://github.com/RikenClock/pulse_sequencer/blob/master/wiki_related/001_blank_LabRAD.tiff)
 
-Then those two servers should appear.
+3. Then those two servers should appear.
 
 ![LabRAD basic server](https://github.com/RikenClock/pulse_sequencer/blob/master/wiki_related/003_basic_server_LabRAD.tiff)
 
