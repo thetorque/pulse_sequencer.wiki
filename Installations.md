@@ -35,3 +35,5 @@ This should be enough to get LabRAD and the Pulser server running. After this, y
 ### Revision Log
 
 7/15/2015
+- Update python version from 9 to 10.
+- Add PyQt, Win32event and qtreactor steps.
