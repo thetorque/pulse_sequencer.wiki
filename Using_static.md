@@ -38,6 +38,8 @@ So now that the server is running, to make the server change the frequency or am
 
 8) Let's now change the frequency. Do `pulser.frequency('DDS_0', WithUnit(80.0,'MHz'))`.
 
+9) If you don't like command line, we have a simple PyQt-based GUI frontend in the folder `clients`. Simply execute `python DDS_CONTROL.py`.
+
 ### Description of the configuration file
 
 In the DDS setting of `hardwareConfiguration.py`, there are a few parameters in the line `'DDS_0':ddsConfiguration(0, (0.01, 400.0), (-48,-5.0), 70.0, -40)`.
