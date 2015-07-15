@@ -16,3 +16,5 @@ In this page, we describe steps that will get the Pulser up and running in a sim
 
 4) Navigate in the command prompt to "Python_files" -> "servers" -> "pulser". Then run the server script by typing `python pulser_ok.py`
 
+5) If there's nothing wrong, the Pulser server should appear in the LabRAD manager.
+
