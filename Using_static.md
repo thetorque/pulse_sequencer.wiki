@@ -14,3 +14,5 @@ In this page, we describe steps that will get the Pulser up and running in a sim
 
 ![LabRAD basic server](https://github.com/RikenClock/pulse_sequencer/blob/master/wiki_related/003_basic_server_LabRAD.tiff)
 
+4) Navigate in the command prompt to "Python_files" -> "servers" -> "pulser". Then run the server script by typing `python pulser_ok.py`
+
