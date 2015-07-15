@@ -31,3 +31,7 @@ There is an installation log when I setup a new computer at [this page](https://
 13. Once you have purchased the Opal Kelly FPGA module XEM6010 also install the FrontPanel software that comes with it. This will make your computer recognize the XEM6010 once the USB cable is connected.
 
 This should be enough to get LabRAD and the Pulser server running. After this, you might have to install LabVIEW if you haven't done so.
+
+### Revision Log
+
+7/15/2015
