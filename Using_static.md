@@ -41,3 +41,11 @@ So now that the server is running, to make the server change the frequency or am
 ### Description of the configuration file
 
 In the DDS setting of `hardwareConfiguration.py`, there are a few parameters in the line `'DDS_0':ddsConfiguration(0, (0.01, 400.0), (-48,-5.0), 70.0, -40)`.
+
+- First one is the name. It's now set to `DDS_0`.
+- Next number right after the parenthesis is the channel number. This is `0`.
+- Next is the allowed frequency range in MHz. This is from 0.01 MHz to 400.0. If you try to set the frequency beyond this range, the program will complain.
+- Next is the allowed amplitude range. It's -48.0 dBm to -5.0 dBm.
+- Next is the initial frequency (set to 70.0 MHz).
+- Last number is the initial amplitude (set to -40.0 dBm).
+
