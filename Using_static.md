@@ -34,7 +34,7 @@ So now that the server is running, to make the server change the frequency or am
 
 6) We are using LabRAD framework and all quantity should have appropriate unit. To use that we have to import necessary packages first. Do `from labrad.units import WithUnit`. Now after this, any quantity that has unit should be declared as `value = WithUnit(2.0, 'MHz')`
 
-7) So let's try changing the amplitude of "DDS_0" channel. Do `pulser.amplitude('DDS_0', WithUnit(-10,'dBm'))'. This will set the amplitude to -10 dBm.
+7) So let's try changing the amplitude of "DDS_0" channel. Do `pulser.amplitude('DDS_0', WithUnit(-10,'dBm'))`. This will set the amplitude to -10 dBm.
 
 8) Let's now change the frequency. Do `pulser.frequency('DDS_0', WithUnit(80.0,'MHz'))`.
 
@@ -48,4 +48,6 @@ In the DDS setting of `hardwareConfiguration.py`, there are a few parameters in 
 - Next is the allowed amplitude range. It's -48.0 dBm to -5.0 dBm.
 - Next is the initial frequency (set to 70.0 MHz).
 - Last number is the initial amplitude (set to -40.0 dBm).
+
+Initial values are the setting that the pulser server will set all the channels to right after we started the server (by running `python pulser_ok.py`). So that being said, for all the changes in the configuration file to take effect, you have to stop the pulser server and restart it.
 
