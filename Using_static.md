@@ -30,4 +30,10 @@ So now that the server is running, to make the server change the frequency or am
 
 4) Do `pulser = cxn.pulser` then type `pulser` and this will list all available commands that you can use.
 
-5) To change the frequency/amplitude of the DDS channel, we need to know the channel name. This is listed in the file called `hardwareConfiguration.py` in the same "pulser" folder.
+5) To change the frequency/amplitude of the DDS channel, we need to know the channel name. This is listed in the file called `hardwareConfiguration.py` in the same "pulser" folder. Look at where it says "ddsDict". This is where all the channels are configured. By default, the first channel (channel 0) is called "DDS_0"
+
+6) We are using LabRAD framework and all quantity should have appropriate unit. To use that we have to import necessary packages first. Do `from labrad.units import WithUnit`. Now after this, any quantity that has unit should be declared as `value = WithUnit(2.0, 'MHz')`
+
+7) So let's try changing the amplitude of "DDS_0" channel. Do `pulser.amplitude('DDS_0', WithUnit(-10,'dBm'))'. This will set the amplitude to -10 dBm.
+
+8) Let's now change the frequency. Do `pulser.frequency('DDS_0', WithUnit(80.0,'MHz'))`.
