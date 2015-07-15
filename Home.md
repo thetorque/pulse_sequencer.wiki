@@ -2,9 +2,9 @@ This is a wiki page that describes the basic of the pulse sequencer (a.k.a. Puls
 
 We are pleased to announce that we put a write-up that describes our system on ArXiv [here.](http://arxiv.org/abs/1507.03122)
 
-### Basic Tutorial
+### Basic Tutorials
 
-[System Requirement](https://github.com/RikenClock/pulse_sequencer/wiki/System-requirements)
+[System Requirements](https://github.com/RikenClock/pulse_sequencer/wiki/System-requirements)
 
 [Installations](https://github.com/RikenClock/pulse_sequencer/wiki/Installations)
 
