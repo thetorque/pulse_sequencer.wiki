@@ -4,7 +4,7 @@ We will describe an installation procedure for a Windows 8.1 machine.
 
 There is an installation log when I setup a new computer at [this page](https://github.com/thetorque/LatticeUmi/wiki/Installation-of-LabRad-on-a-Windows-8.1-computer), but here we will weed out any unnecessary steps and make a minimal setup to start using Pulser right away.
 
-1. Install python 2.7.9 for windows [here](https://www.python.org/downloads/release/python-279/).
+1. Install python 2.7.10 for windows [here](https://www.python.org/downloads/release/python-2710/).
 
 2. Set Windows environmental variables. Add C:\Python27 and C:\Python27\Scripts to the PATH variable.
 
@@ -20,8 +20,14 @@ There is an installation log when I setup a new computer at [this page](https://
 
 8. Install treedict by typing "easy_install treedict" in the command prompt. Note that you might have to install Microsoft Visual C++ compiler for Python2.7 first.
 
-9. Get the python scripts from the repository of this project.
+9. Install PyQt from [here.](http://www.riverbankcomputing.com/software/pyqt/download)
 
-10. Once you have purchased the Opal Kelly FPGA module XEM6010 also install the FrontPanel software that comes with it.
+10. Install qtreactor by going to the Command Prompt and type: `pip install qt4reactor==1.0`
+
+11. Install Win32event from [here.](http://sourceforge.net/projects/pywin32/files/pywin32/Build%20219/)
+
+12. Get the python scripts from the repository of this project.
+
+13. Once you have purchased the Opal Kelly FPGA module XEM6010 also install the FrontPanel software that comes with it. This will make your computer recognize the XEM6010 once the USB cable is connected.
 
 This should be enough to get LabRAD and the Pulser server running. After this, you might have to install LabVIEW if you haven't done so.
