@@ -18,7 +18,7 @@ There is an installation log when I setup a new computer at [this page](https://
 
 7. Get the LabRAD manager from [here.](http://sourceforge.net/projects/labrad/files/LabRAD/)
 
-8. Install treedict by typing "easy_install treedict" in the command prompt. Note that you might have to install Microsoft Visual C++ compiler for Python2.7 first.
+8. Install treedict by typing "easy_install treedict" in the command prompt. Note that you might have to install Microsoft Visual C++ compiler for Python2.7 first:[here](http://www.microsoft.com/en-us/download/details.aspx?id=44266).
 
 9. Install PyQt from [here.](http://www.riverbankcomputing.com/software/pyqt/download)
 
