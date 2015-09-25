@@ -9,3 +9,5 @@ We are pleased to announce that we put a write-up that describes our system on A
 [Installations](https://github.com/RikenClock/pulse_sequencer/wiki/Installations)
 
 [Using the Pulser](https://github.com/RikenClock/pulse_sequencer/wiki/Using_static) in a simple fixed frequency mode.
+
+[FAQ](https://github.com/RikenClock/pulse_sequencer/wiki/FAQ)
