@@ -30,7 +30,7 @@ There is an installation log when I setup a new computer at [this page](https://
 
 13. Once you have purchased the Opal Kelly FPGA module XEM6010 also install the FrontPanel software that comes with it. This will make your computer recognize the XEM6010 once the USB cable is connected.
 
-### Configure your XEM6010 model
+### Configure your XEM6010 module
 
 1. When running pulser server in LabRAD manager, the server looks for an OK FPGA module named "Pulser2" or something else if you have changed it in the hardwareConfiguration.py file. So you have to configure your module to have a correct name.
 
