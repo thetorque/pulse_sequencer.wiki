@@ -5,3 +5,7 @@ The RF amplitude of each DDS board is controlled by the variable-gain-amplifier.
 There is this jumper shown in the picture below.
 
 ![Amplitude pins](https://github.com/RikenClock/pulse_sequencer/blob/master/wiki_related/004_amplitude_tuning.jpg)
+
+The pins configuration is an inverted-T. The top pad is ground. Center pad is the signal to the VGA. Left is the output from the DAC (so jump the center pin to this pin if you want regular tuning of the amplitude, as shown in the picture). The right pad is a fixed 1.4 V. So jump the center pin to the right will have the VGA always at the highest gain. So you can either turning on or off but not tune the amplitude.
+
+Leaving the center pin unconnected will probably have the effect of max gain.
