@@ -18,7 +18,7 @@ In this page, we describe steps that will get the Pulser up and running in a sim
 
 5) If there's nothing wrong, the Pulser server should appear in the LabRAD manager.
 
-### Using the server by a client connection
+### Talking to the server by a client connection
 
 So now that the server is running, to make the server change the frequency or amplitude of one of the DDS channel, we need to use a "client" to talk to the server.
 
