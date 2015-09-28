@@ -55,3 +55,4 @@ Initial values are the setting that the pulser server will set all the channels 
 
 ### Using the PyQT GUI to control the DDS
 
+By running `python DDS_CONTROL.py`, you can use a GUI client that control the amplitude and frequency of the DDS channels. However, there are a few settings that we should make sure that are correct.
