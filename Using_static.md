@@ -53,3 +53,5 @@ In the DDS setting of `hardwareConfiguration.py`, there are a few parameters in 
 
 Initial values are the setting that the pulser server will set all the channels to right after we started the server (by running `python pulser_ok.py`). So that being said, for all the changes in the configuration file to take effect, you have to stop the pulser server and restart it.
 
+### Using the PyQT GUI to control the DDS
+
