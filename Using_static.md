@@ -59,4 +59,10 @@ By running `python DDS_CONTROL.py`, you can use a GUI client that control the am
 
 The GUI client will look for a channel name that matches what's listed in the registry. The location of the registry is set in the very first picture of this page. If you want to change it's location, you can edit it in `LabRAD.ini` file.
 
-Now in the registry folder, there is a folder called `Clients.dir/DDS Control.dir` and there is a file called `display_channels.key`. 
+Now in the registry folder, there is a folder called `Clients.dir/DDS Control.dir` and there is a file called `display_channels.key`. We just have to make sure that the name listed in this `key` matches the name (not the channel) of the DDS channel in the `hardwareConfiguration.py` file.
+
+Once you have made change in the registry, you have to restart LabRAD manager for the registry to update.
+
+The GUI should look something like this
+
+![DDS GUI](https://github.com/RikenClock/pulse_sequencer/blob/master/wiki_related/005_DDS_GUI_sample.jpg)
