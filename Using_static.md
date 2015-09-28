@@ -56,3 +56,7 @@ Initial values are the setting that the pulser server will set all the channels 
 ### Using the PyQT GUI to control the DDS
 
 By running `python DDS_CONTROL.py`, you can use a GUI client that control the amplitude and frequency of the DDS channels. However, there are a few settings that we should make sure that are correct.
+
+The GUI client will look for a channel name that matches what's listed in the registry. The location of the registry is set in the very first picture of this page. If you want to change it's location, you can edit it in `LabRAD.ini` file.
+
+Now in the registry folder, there is a folder called `Clients.dir/DDS Control.dir` and there is a file called `display_channels.key`. 
