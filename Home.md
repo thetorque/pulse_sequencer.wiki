@@ -12,4 +12,10 @@ We are pleased to announce that we put a write-up that describes our system on A
 
 [Using the Pulser](https://github.com/RikenClock/pulse_sequencer/wiki/Using_static) in a simple fixed frequency mode.
 
+### More advanced functionality
+
+[Using the Pulser](https://github.com/RikenClock/pulse_sequencer/wiki/Using_pulse_sequence) in a pulse sequence mode.
+
+### Other useful information
+
 [FAQ](https://github.com/RikenClock/pulse_sequencer/wiki/FAQ)
