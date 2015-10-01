@@ -75,4 +75,14 @@ frequency = WithUnit(120.1, 'MHz')
 amplitude = WithUnit(-20.0, 'dBm')
 phase = WithUnit(0.0, 'deg')
 ```
-Now, for the `frequency_ramp_rate` and `amplitude_ramp_rate` arguments, 
+Now, for the `frequency_ramp_rate` and `amplitude_ramp_rate` arguments, the correct units are something like MHz/s or dBm/s. But due to some difficulty in implement these unit, we instead use units per ms instead. So
+```python
+frequency_ramp_rate = WithUnit(0.3, 'MHz')
+```
+will do a frequency ramp of the rate of 0.3 MHz per 1 millisecond. And
+```python
+amplitude_ramp_rate = WithUnit(1.0, 'dBm')
+```
+will ramp the amplitude (linear in dB scale) at the rate of 1.0 dBm per 1 millisecond.
+
+One import thing to remember is that you have to make sure yourself that you finish ramping within the duration of your DDS pulse. We will look into more details about frequency and amplitude ramping later.
