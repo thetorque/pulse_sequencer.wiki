@@ -30,4 +30,13 @@ p.new_sequence()
 ```
 which defines a new sequence of the pulser.
 
-Next we add to the pulse sequence a few TTL timing. The syntax is "channel_name, start_time and duration of the pulse."
+Next we add to the pulse sequence a few TTL timing. The syntax is "channel_name, start_time and duration of the pulse." So
+```python
+p.add_ttl_pulse('ttl_0', WithUnit(0, 'ms'), WithUnit(100, 'ms'))
+```
+will add a 100 ms-long TTL pulse that starts at t = 0 ms for TTL channel named 'ttl_0'. The naming of the channel can be changed in the hardwareConfiguration.py file.
+
+Once you have added as many TTL pulses as you want, we then "program" the pulse sequence to the FPGA. This is the step where actual data transfer happens between the computer and the FPGA. We do this by executing
+```python
+p.program_sequence()
+```
