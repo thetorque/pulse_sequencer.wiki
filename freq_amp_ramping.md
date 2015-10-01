@@ -5,4 +5,4 @@ DDS = [('DDS_0', start_time, duration, frequency, amplitude, phase, frequency_ra
 ```
 
 
-![Freq ramping](https://github.com/RikenClock/pulse_sequencer/blob/master/wiki_related/006_frequency_ramp.jpeg)
+![Freq ramping](https://github.com/RikenClock/pulse_sequencer/blob/master/wiki_related/006_frequency_ramp.jpg)
