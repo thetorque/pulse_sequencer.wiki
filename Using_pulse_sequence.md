@@ -40,3 +40,17 @@ Once you have added as many TTL pulses as you want, we then "program" the pulse 
 ```python
 p.program_sequence()
 ```
+
+Once the pulse sequence data is transferred to the FPGA, we can tell it to repeat the sequence as many times as we want. In this case, we only want to run the sequence once. So the number in the argument is '1'.
+```python
+p.start_number(1)
+```
+
+Some sequences will take quite some time to complete. During this time, it's best not to do anything to the Pulser system. So this command
+```python
+p.wait_sequence_done()
+```
+will wait until the pulse sequence is done (including the number of times we asked it to run). Then the last step is to 'shut down' by executing
+```python
+p.stop_sequence()
+```
