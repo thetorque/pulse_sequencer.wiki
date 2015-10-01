@@ -16,7 +16,7 @@ We are pleased to announce that we put a write-up that describes our system on A
 
 [Using the Pulser](https://github.com/RikenClock/pulse_sequencer/wiki/Using_pulse_sequence) in a pulse sequence mode.
 
-[Technical] details about frequency and amplitude ramping (https://github.com/RikenClock/pulse_sequencer/wiki/freq_amp_ramping).
+[Technical](https://github.com/RikenClock/pulse_sequencer/wiki/freq_amp_ramping) details about frequency and amplitude ramping .
 
 ### Other useful information
 
