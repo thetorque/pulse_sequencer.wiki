@@ -60,3 +60,10 @@ p.stop_sequence()
 Using only TTL pulses in your experiment might not be as flexible enough, especially is your setup has a few acousto-optical modulators (AOMs). In this case, it makes more sense to just control the RF signal driving the AOMs directly.
 
 To add DDS pulses into the pulse sequence, after you add the TTL pulses (but before the `p.program_sequence()` line), you have to define a list of DDS pulses like this:
+
+```python
+DDS = [('DDS_0', start_time, duration, frequency, amplitude, phase, frequency_ramp_rate, amplitude_ramp_rate),
+('DDS_1', start_time, duration, frequency, amplitude, phase, frequency_ramp_rate, amplitude_ramp_rate),
+]
+
+```
