@@ -4,5 +4,6 @@ DDS = [('DDS_0', start_time, duration, frequency, amplitude, phase, frequency_ra
 ]
 ```
 
+Now supposed we want to create a DDS pulse (with a fixed amplitude) that consists of a frequency ramp as shown in the figure below, how do we write it?
 
 ![Freq ramping](https://github.com/RikenClock/pulse_sequencer/blob/master/wiki_related/006_frequency_ramp.jpg)
