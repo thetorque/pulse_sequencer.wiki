@@ -86,3 +86,9 @@ amplitude_ramp_rate = WithUnit(1.0, 'dBm')
 will ramp the amplitude (linear in dB scale) at the rate of 1.0 dBm per 1 millisecond.
 
 One import thing to remember is that you have to make sure yourself that you finish ramping within the duration of your DDS pulse. We will look into more details about frequency and amplitude ramping later.
+
+Once you have defined the list of the DDS pulse in the variable `DDS`, then we have to program to the pulse by doing
+```python
+p.add_dds_pulses(DDS)
+```
+and then we can do the normal `p.program_sequence()` as usual.
