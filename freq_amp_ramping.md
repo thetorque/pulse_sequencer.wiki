@@ -26,4 +26,4 @@ DDS = [('DDS_0', start_time = 0 ms, duration = 50 ms, freq = 40 MHz, freq_ramp =
 
 The first pulse and the third pulse are quite simple. But make sure you understand the second pulse. The frequency in the pulse is the "target" frequency, which is 75.0 MHz in this case. And "freq_ramp" rate is how fast you ramp to that frequency. If this is 0 MHz/ms, it just jumps to the new frequency like usual. You have to make sure that it reaches the target frequency in time. In our case, the duration of the 2nd pulse is 70 ms. You change the frequency from 40 MHz to 75 MHz (which is by 35 MHz). So the slowest ramp you can do is 35 MHz/70 ms = 0.5 MHz/ms.
 
-Doing ramps in amplitude is the same concept.
+Doing ramps in amplitude is similar.
