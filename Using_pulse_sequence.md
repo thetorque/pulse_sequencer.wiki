@@ -8,4 +8,18 @@ We show here a simple example that allows us to program a pulse sequence to the 
 from labrad.units import WithUnit
 from treedict import TreeDict
 import labrad
+
+cxn = labrad.connect()
+p = cxn.pulser
+
+p.new_sequence()
+
+p.add_ttl_pulse('ttl_0', WithUnit(0, 'ms'), WithUnit(100, 'ms'))
+p.add_ttl_pulse('ttl_0', WithUnit(200, 'ms'), WithUnit(100, 'ms'))
+
+p.program_sequence()
+
+p.start_number(1)
+p.wait_sequence_done()
+p.stop_sequence()
 ```
