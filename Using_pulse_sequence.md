@@ -65,5 +65,14 @@ To add DDS pulses into the pulse sequence, after you add the TTL pulses (but bef
 DDS = [('DDS_0', start_time, duration, frequency, amplitude, phase, frequency_ramp_rate, amplitude_ramp_rate),
 ('DDS_1', start_time, duration, frequency, amplitude, phase, frequency_ramp_rate, amplitude_ramp_rate),
 ]
-
 ```
+
+Each argument is pretty self-explanatory. Make sure that they all have appropriate units. So, for example,
+```python
+start_time = WithUnit(0.1,'ms')
+duration = WithUnit(100.0, 'ms')
+frequency = WithUnit(120.1, 'MHz')
+amplitude = WithUnit(-20.0, 'dBm')
+phase = WithUnit(0.0, 'deg')
+```
+Now, for the `frequency_ramp_rate` and `amplitude_ramp_rate` arguments, 
