@@ -54,3 +54,9 @@ will wait until the pulse sequence is done (including the number of times we ask
 ```python
 p.stop_sequence()
 ```
+
+### Adding DDS pulses to the pulse sequence
+
+Using only TTL pulses in your experiment might not be as flexible enough, especially is your setup has a few acousto-optical modulators (AOMs). In this case, it makes more sense to just control the RF signal driving the AOMs directly.
+
+To add DDS pulses into the pulse sequence, after you add the TTL pulses (but before the `p.program_sequence()` line), you have to define a list of DDS pulses like this:
