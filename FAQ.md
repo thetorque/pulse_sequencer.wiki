@@ -10,4 +10,4 @@ If you are running Windows 7 and Python 2.7.10 32-bit, installing "FrontPanelUSB
 
 #### Cannot change output amplitude
 
-There is a jumper (P8) on the back side of the DDS board, put a jumper on Var side to enable variable amplitude.
+There is a jumper (P8) on the back side of the DDS board, put a jumper on Var side to enable variable amplitude. See [this page.](https://github.com/RikenClock/pulse_sequencer/wiki/Hardware_setup)
