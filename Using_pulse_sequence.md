@@ -23,3 +23,11 @@ p.start_number(1)
 p.wait_sequence_done()
 p.stop_sequence()
 ```
+
+First few lines are some standard packages importation. The first import line of code is
+```python
+p.new_sequence()
+```
+which defines a new sequence of the pulser.
+
+Next we add to the pulse sequence a few TTL timing. The syntax is "channel_name, start_time and duration of the pulse."
