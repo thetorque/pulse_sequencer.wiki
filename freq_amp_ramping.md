@@ -18,5 +18,8 @@ Also we will skip writing `WithUnit` because it's pretty tiring to have to type 
 
 So the figure above is written like this:
 ```python
-DDS = [('DDS_0',
+DDS = [('DDS_0', start_time = 0 ms, duration = 50 ms, freq = 40 MHz, freq_ramp = 0 MHz/ms),
+('DDS_0', start_time = 50 ms, duration = 70 ms, freq = 75.0 MHz, freq_ramp = 0.875 MHz/ms),
+('DDS_0', start_time = 120 ms, duration = 200 ms, freq = 20 MHz, freq_ramp = 0 MHz/ms),
+]
 ```
