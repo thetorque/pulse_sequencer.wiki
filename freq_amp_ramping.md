@@ -7,3 +7,16 @@ DDS = [('DDS_0', start_time, duration, frequency, amplitude, phase, frequency_ra
 Now supposed we want to create a DDS pulse (with a fixed amplitude) that consists of a frequency ramp as shown in the figure below, how do we write it?
 
 ![Freq ramping](https://github.com/RikenClock/pulse_sequencer/blob/master/wiki_related/006_frequency_ramp.jpg)
+
+So we will assume that other variables are defined as
+```python
+amp = WithUnit(-20, 'dBm')
+phase = WithUnit(0,'deg')
+amp_ramp_rate = WithUnit(0,'dBm')
+```
+Also we will skip writing `WithUnit` because it's pretty tiring to have to type it all the time. Don't forget to put it in in the real code.
+
+So the figure above is written like this:
+```python
+DDS = [('DDS_0',
+```
