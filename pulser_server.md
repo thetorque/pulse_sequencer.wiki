@@ -60,3 +60,7 @@ There are many settings that can be changed depending on the DDS system. For exa
 
 I would like to hi-light a few useful settings in the `hardwareConfiguration.py` file.
 
+```python
+self.boardfreqrange = args.get('boardfreqrange', (0.0, 2000.0))
+```
+This line contains the reference frequency of the DDS board. In this case, it's 2000 MHz. DDS channel acts as a frequency scaler. So if you change your reference frequency to, for example, 1.5 GHz, you have to change this line to `(0.0, 1500.0)`.
