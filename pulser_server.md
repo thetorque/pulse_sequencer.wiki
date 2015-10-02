@@ -64,3 +64,8 @@ I would like to hi-light a few useful settings in the `hardwareConfiguration.py`
 self.boardfreqrange = args.get('boardfreqrange', (0.0, 2000.0))
 ```
 This line contains the reference frequency of the DDS board. In this case, it's 2000 MHz. DDS channel acts as a frequency scaler. So if you change your reference frequency to, for example, 1.5 GHz, you have to change this line to `(0.0, 1500.0)`.
+
+```python
+self.boardamplrange = args.get('boardamplrange', (-48.0, 6.0))
+```
+This is the range of the amplitude output of the DDS board (in dBm). Note that each DDS board will not output exactly the same amplitude even if you tell them to do so. This is because electronic components are a bit different. But they are roughly the same. Note that this is not the soft-limit of your DDS but the actual full range of amplitude your DDS can output.
