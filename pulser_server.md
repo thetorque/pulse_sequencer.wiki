@@ -34,3 +34,14 @@ class Pulser(LabradServer, DDS, LineTrigger):
 ```
 
 A LabRAD server should inherit from the `LabradServer` class. In our case, we also inherit from `DDS` class (which also inherits from `LabradServer` class). We do this because the actual pulser hardware is doing many things like TTL switching, PMT counting, DDS pulser generator. The class `DDS` contains all the methods that's related to DDS frequency/amplitude programming. There's also a package `api` what contains FPGA board programming which we imported in this server.
+
+#### Running the server
+There are multiple ways of running LabRAD server. The easiest is to run this python script itself. At the end of this script, you will see
+
+```python
+if __name__ == "__main__":
+    from labrad import util
+    util.runServer( Pulser() )
+```
+
+So if you run this script in the command_line like `python pulser_ok.py` it will run this chunk of code.
