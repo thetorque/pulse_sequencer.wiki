@@ -26,3 +26,4 @@ timeout = 20
 ### END NODE INFO
 '''
 ```
+This header section is to decide which name of the server to display on the LabRAD manager.
