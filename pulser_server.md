@@ -69,3 +69,21 @@ This line contains the reference frequency of the DDS board. In this case, it's 
 self.boardamplrange = args.get('boardamplrange', (-48.0, 6.0))
 ```
 This is the range of the amplitude output of the DDS board (in dBm). Note that each DDS board will not output exactly the same amplitude even if you tell them to do so. This is because electronic components are a bit different. But they are roughly the same. Note that this is not the soft-limit of your DDS but the actual full range of amplitude your DDS can output.
+
+```python
+'sMOT_PROBE':channelConfiguration(1, False, False, False, False),
+```
+This is a configuration for output TTL channel. First string is the name of the channel `sMOT_PROBE`. Next number is the physics channel address. Next four booleans are `ismanual, manualstate,  manualinversion, autoinversion'
+
+`ismanual` boolean sets if this channel will be a TTL channel that we control manually by default. This is for TTL channel that's not part of the pulse sequence.
+
+`manualstate` boolean sets the default state of the TTL channel.
+
+`manualinversion` boolean sets whether we apply a NOT gate to this channel or not.
+
+`autoinversion` boolean sets whether we apply a NOT gate to this channel when it's configured to be `auto.`
+
+
+```python
+'DDS_0':ddsConfiguration(    0,  (0.0,800.0),   (-48.0,6.0),  70.0,   -48.0),
+```
