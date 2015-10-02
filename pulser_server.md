@@ -73,7 +73,7 @@ This is the range of the amplitude output of the DDS board (in dBm). Note that e
 ```python
 'sMOT_PROBE':channelConfiguration(1, False, False, False, False),
 ```
-This is a configuration for output TTL channel. First string is the name of the channel `sMOT_PROBE`. Next number is the physics channel address. Next four booleans are `ismanual, manualstate,  manualinversion, autoinversion'
+This is a configuration for output TTL channel. First string is the name of the channel `sMOT_PROBE`. Next number is the physics channel address. Next four booleans are `ismanual, manualstate,  manualinversion, autoinversion`.
 
 `ismanual` boolean sets if this channel will be a TTL channel that we control manually by default. This is for TTL channel that's not part of the pulse sequence.
 
@@ -81,7 +81,7 @@ This is a configuration for output TTL channel. First string is the name of the 
 
 `manualinversion` boolean sets whether we apply a NOT gate to this channel or not.
 
-`autoinversion` boolean sets whether we apply a NOT gate to this channel when it's configured to be `auto.`
+`autoinversion` boolean sets whether we apply a NOT gate to this channel when it's configured to be `auto`.
 
 
 ```python
