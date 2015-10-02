@@ -34,8 +34,11 @@ We are pleased to announce that we put a write-up that describes our system on A
 A few labs use LabRAD for the whole experiment control (while this page only contains the functionality of the Pulser/DDS). So there are a few tutorial/WIKI pages on various things related to LabRAD. It's my hope to consolidate these in the near future.
 
 [Repo](https://github.com/thetorque/LatticeUmi/wiki) for running an optical lattice clock (Hg clock at RIKEN)
+
 [Repo](https://github.com/AMOLabRAD) for setting up a new experiment based on Berkeley's structure (UCLA)
+
 [Repo](https://github.com/HaeffnerLab/HaeffnerLabLattice) of UC Berkeley's ion trapping experiment (Hartmut's group at UC Berkeley)
+
 [Page](https://github.com/martinisgroup) of John Martinis' group. The origin of LabRAD (UC, Santa Barbara)
 
 
