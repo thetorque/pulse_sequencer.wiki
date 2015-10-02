@@ -89,3 +89,5 @@ This is a configuration for output TTL channel. First string is the name of the 
 ```
 
 The syntax is `(address, allowedfreqrange, allowedamplrange, frequency, amplitude)`, where `frequency` is the default frequency of the channel once the Pulser is powered on and `amplitude` is the default amplitude.
+
+#### After changing anything in hardwareConfiguration.py you have to restart the Pulser server!!
