@@ -53,3 +53,10 @@ if __name__ == "__main__":
 ```
 
 So if you run this script in the command_line like `python pulser_ok.py` it will run this chunk of code.
+
+#### Hardware Configuration file
+
+There are many settings that can be changed depending on the DDS system. For example, different Pulser at different labs might have different reference frequency. At RIKEN we use 2 GHz, but at UCLA it might be 1 GHz. It's convenient to have one universal file that contains all the relevant setting.
+
+I would like to hi-light a few useful settings in the `hardwareConfiguration.py` file.
+
