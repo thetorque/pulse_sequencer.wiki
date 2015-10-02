@@ -27,3 +27,10 @@ timeout = 20
 '''
 ```
 This header section is to decide which name of the server to display on the LabRAD manager.
+
+#### LabRAD server class
+```python
+class Pulser(LabradServer, DDS, LineTrigger):
+```
+
+A LabRAD server should inherit from the `LabradServer` class. In our case, we also inherit from `DDS` class (which also inherits from `LabradServer` class). We do this because the actual pulser hardware is doing many things like TTL switching, PMT counting, DDS pulser generator. The class `DDS` contains all the methods that's related to DDS frequency/amplitude programming. There's also a package `api` what contains FPGA board programming which we imported in this server.
