@@ -87,3 +87,5 @@ This is a configuration for output TTL channel. First string is the name of the 
 ```python
 'DDS_0':ddsConfiguration(    0,  (0.0,800.0),   (-48.0,6.0),  70.0,   -48.0),
 ```
+
+The syntax is `(address, allowedfreqrange, allowedamplrange, frequency, amplitude)`, where `frequency` is the default frequency of the channel once the Pulser is powered on and `amplitude` is the default amplitude.
