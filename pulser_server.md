@@ -35,6 +35,14 @@ class Pulser(LabradServer, DDS, LineTrigger):
 
 A LabRAD server should inherit from the `LabradServer` class. In our case, we also inherit from `DDS` class (which also inherits from `LabradServer` class). We do this because the actual pulser hardware is doing many things like TTL switching, PMT counting, DDS pulser generator. The class `DDS` contains all the methods that's related to DDS frequency/amplitude programming. There's also a package `api` what contains FPGA board programming which we imported in this server.
 
+#### What is LineTrigger?
+
+LineTrigger is a functionality of the Pulser to start a pulse sequence conditioned on the state of one of its TTL input. This is useful in many scenarios.
+
+First example is synchronisation to the 50/60 Hz AC power line. In an experiment where there are many electronic equipment nearby, there is magnetic field noise generated from current running in the power line in the lab. And of course depending on the phase of the 50/60 Hz, you might get different value of magnetic field. So if we run an experiment (pulse sequence) always at the same phase of the 50/60 Hz noise, then we decouple this noise from other noise in the lab.
+
+Second example is synchronisation between multiple clocks. When we want to measure a frequency ration between two clocks, it is better to probe both clocks at the same time to establish common noise rejection of the clock laser. So one experiment can trigger another experiment. In this way, the timing between multiple experiments is completely under control.
+
 #### Running the server
 There are multiple ways of running LabRAD server. The easiest is to run this python script itself. At the end of this script, you will see
 
