@@ -2,5 +2,27 @@ Once you have used the Pulser/DDS for some time, you might want to dig into the 
 
 The code is basically written by Mike Ramm when we were graduate students at UC Berkeley. I, on the other hand, am not an expert in python code. So there might be some mistake. If you find one, please contact me and I will correct it.
 
-#### Pulser server structure
+### Pulser server structure
 
+The full code is in the repository. So I will not repost it here. I will instead try to explain a few important part of code.
+
+#### Header of LabRAD server
+```python
+'''
+### BEGIN NODE INFO
+[info]
+name = Pulser
+version = 1.2
+description =
+instancename = Pulser
+
+[startup]
+cmdline = %PYTHON% %FILE%
+timeout = 20
+
+[shutdown]
+message = 987654321
+timeout = 20
+### END NODE INFO
+'''
+```
