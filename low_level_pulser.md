@@ -1,0 +1,1 @@
+You can of course talk to the Pulser module directly using Python command-line without using the LabRAD framework. I plan to explain how I do it at some point. Please take a look, for the time being, at the file `api.py`.
