@@ -11,3 +11,11 @@ If you are running Windows 7 and Python 2.7.10 32-bit, installing "FrontPanelUSB
 #### Cannot change output amplitude
 
 There is a jumper (P8) on the back side of the DDS board, put a jumper on Var side to enable variable amplitude. See [this page.](https://github.com/RikenClock/pulse_sequencer/wiki/Hardware_setup)
+
+#### Pulser doesn't count the PMT signal
+
+There can be a few possibilities.
+
+- check if the level translator on the breakout board is working correctly.
+
+- check if the VHDL file (rather, the Xilinx project file for the Pulser) has a correct pin assignment for PMT input.
