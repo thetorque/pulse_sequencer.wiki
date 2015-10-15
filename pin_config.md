@@ -1,0 +1,1 @@
+![Pin configuration](https://github.com/RikenClock/pulse_sequencer/blob/master/wiki_related/gallery/007_pin_connection.tiff)
