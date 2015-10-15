@@ -29,6 +29,8 @@ We are pleased to announce that we put a write-up that describes our system on A
 
 [FAQ](https://github.com/RikenClock/pulse_sequencer/wiki/FAQ)
 
+[List](https://github.com/RikenClock/pulse_sequencer/wiki/to_fix) of things to fix in the next version.
+
 [Pictures](https://github.com/RikenClock/pulse_sequencer/wiki/Gallery) of DDS setups around the world.
 
 ### Useful links
@@ -42,5 +44,4 @@ A few labs use LabRAD for the whole experiment control (while this page only con
 [Repo](https://github.com/HaeffnerLab/HaeffnerLabLattice) of UC Berkeley's ion trapping experiment (Hartmut's group at UC Berkeley)
 
 [Page](https://github.com/martinisgroup) of John Martinis' group. The origin of LabRAD (UC, Santa Barbara)
-
 
