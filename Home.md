@@ -1,6 +1,6 @@
 This is a wiki page that describes the basic of the pulse sequencer (a.k.a. Pulser) that is developed by Thaned Pruttivarasin at Berkeley and now at RIKEN (Japan).
 
-We are pleased to announce that we put a write-up that describes our system on ArXiv [here.](http://arxiv.org/abs/1507.03122)
+We are pleased to announce that we put a write-up that describes our system on ArXiv [here.](http://arxiv.org/abs/1507.03122) The paper is published in Rev. Sci. Instrum. [here.](http://scitation.aip.org/content/aip/journal/rsi/86/11/10.1063/1.4935476)
 
 ### Basic tutorials
 
