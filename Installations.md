@@ -18,6 +18,8 @@ There is an installation log when I setup a new computer at [this page](https://
 
 Note here that you might have to build the package yourself. It's very easy to do. Use command prompt to go into the Numpy folder you just download and type
 ```python
+python setup.py install
+```
 
 7. Get the LabRAD manager from [here.](http://sourceforge.net/projects/labrad/files/LabRAD/)
 
