@@ -16,6 +16,9 @@ There is an installation log when I setup a new computer at [this page](https://
 
 6. Install [NumPy](http://sourceforge.net/projects/numpy/files/)
 
+Note here that you might have to build the package yourself. It's very easy to do. Use command prompt to go into the Numpy folder you just download and type
+```python
+
 7. Get the LabRAD manager from [here.](http://sourceforge.net/projects/labrad/files/LabRAD/)
 
 8. Install treedict by typing "easy_install treedict" in the command prompt. Note that you might have to install Microsoft Visual C++ compiler for Python2.7 first:[here](http://www.microsoft.com/en-us/download/details.aspx?id=44266).
