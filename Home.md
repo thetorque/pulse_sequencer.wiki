@@ -12,7 +12,7 @@ We are pleased to announce that we put a write-up that describes our system on A
 
 [Using the Pulser](https://github.com/RikenClock/pulse_sequencer/wiki/Using_static) in a simple fixed frequency mode.
 
-Integrating with LabVIEW [here.](http://sourceforge.net/p/labrad4labview/wiki/Home/)
+[Integrating](https://github.com/RikenClock/pulse_sequencer/wiki/Using_labview) with LabVIEW. Please go [here](http://sourceforge.net/p/labrad4labview/wiki/Home/) to download relevant sub-VIs first. (It's also a very nice read).
 
 ### More advanced functionality
 
