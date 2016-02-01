@@ -8,6 +8,8 @@ Once we order a complete DDS board, we need to program them.
 
 There are 2 10-pin connector on the DDS boards: JTAG and Active-Serial. JTAG is for quick testing of the FPGA. We want to program the EEPROM chip using Active-Serial programming. We do this using Quartus Software from Altera.
 
+![Programming DDS](https://github.com/RikenClock/pulse_sequencer/blob/master/wiki_related/008_programming.tiff)
+
 
 
 
