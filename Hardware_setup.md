@@ -1,5 +1,13 @@
 ### Programming new DDS boards
 
+Each FPGA loses its memory every time we disconnect the power. A goldfish will have longer memory compared to an FPGA. So in this sense, we have to reprogram the FPGA every time before we use it.
+
+On the main OK FPGA, this is done in the software (when you start the Pulser server). However, the DDS boards are a bit more independent. There is a EEPROM programming chip which automatically programs the FPGA after the power is on.
+
+Once we order a complete DDS board, we need to program them.
+
+There are 2 10-pin connector on the DDS boards: JTAG and Active-Serial. JTAG is for quick testing of the FPGA. We want to program the EEPROM chip using Active-Serial programming. We do this using Quartus Software from Altera.
+
 
 
 
