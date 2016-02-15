@@ -20,6 +20,7 @@ We are pleased to announce that we put a write-up that describes our system on A
 
 [Technical](https://github.com/RikenClock/pulse_sequencer/wiki/freq_amp_ramping) details about frequency and amplitude ramping.
 
+[Triggering](https://github.com/RikenClock/pulse_sequencer/wiki/triggering) the start of the pulse sequence externally.
 ### Going through the code
 
 [Understanding](https://github.com/RikenClock/pulse_sequencer/wiki/pulser_server) the pulser server.
