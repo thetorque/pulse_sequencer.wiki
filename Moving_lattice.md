@@ -14,3 +14,4 @@ Example of a GUI interface is shown below:
 
 ![Moving Lattice GUI](https://github.com/RikenClock/pulse_sequencer/blob/master/wiki_related/009_moving_lattice_gui.tiff)
 
+![Modified DDS board](https://github.com/RikenClock/pulse_sequencer/blob/master/wiki_related/011_moving_lattice_dds_boards.tiff)
