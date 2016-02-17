@@ -2,7 +2,7 @@ Moving lattice functionality is an example of doing a non-linear frequency chirp
 
 A concrete example can be seen here:
 
-![Moving Lattice curve](https://github.com/RikenClock/pulse_sequencer/blob/master/wiki_related/010_moving_lattice_freq_curve.tiff)
+![Moving Lattice curve](https://github.com/RikenClock/pulse_sequencer/blob/master/wiki_related/010_moving_lattice_freq_curves.tiff)
 
 Example of a GUI interface is shown below:
 
