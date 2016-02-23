@@ -12,13 +12,15 @@ There is an installation log when I setup a new computer at [this page](https://
 
 4. Install [Zope](https://pypi.python.org/pypi/zope.interface/4.1.2) and [Twisted](https://pypi.python.org/pypi/Twisted/15.4.0). When I installed them, I chose the 32-bit version and they both ran fine.
 
-5. Download and install [PyLabRAD](http://sourceforge.net/projects/pylabrad/files/pylabrad/). After this, try "import labrad" and it shouldn't complain if everything went fine.
+5. Install [NumPy](http://sourceforge.net/projects/numpy/files/NumPy/1.10.2/) Just choose the proper python version of the installer.
 
-6. Install [NumPy](http://sourceforge.net/projects/numpy/files/NumPy/1.10.2/) Just choose the proper python version of the installer.
+6. Download and install [PyLabRAD](https://pypi.python.org/pypi/pylabrad). Installing python-wheel is super easy. Just do `pip install pylabrad...` in the command prompt. (This is the same for other python wheel installation file). After this, try "import labrad" and it shouldn't complain if everything went fine. There might be a warning about installing pyOpenSSL and service_identity. Install them to remove those warning.
 
 7. Get the LabRAD manager from [here.](http://sourceforge.net/projects/labrad/files/LabRAD/)
 
-8. Install treedict by typing "easy_install treedict" in the command prompt. Note that you might have to install Microsoft Visual C++ compiler for Python2.7 first:[here](http://www.microsoft.com/en-us/download/details.aspx?id=44266).
+8.1 Install C++ complier [here](http://www.microsoft.com/en-us/download/details.aspx?id=44266).
+
+8.2 Install treedict by typing "easy_install treedict" in the command prompt. 
 
 9. Install PyQt from [here.](http://www.riverbankcomputing.com/software/pyqt/download)
 
@@ -42,6 +44,10 @@ There is an installation log when I setup a new computer at [this page](https://
 This should be enough to get LabRAD and the Pulser server running. After this, you might have to install LabVIEW if you haven't done so.
 
 ### Revision Log
+
+2/23/2016
+
+- switch the order of pylabrad and numpy. Also pylabrad is updated to 0.94.
 
 7/15/2015
 - Update python version from 9 to 10.
